@@ -33,3 +33,8 @@ __vsc_dbg_trap="$(__vsc_get_trap DEBUG)"
 trap '__vsc_preexec_all "$_"' DEBUG
 __vsc_original_prompt_command=${PROMPT_COMMAND:-}
 echo hello SQL
+ls --color=auto
+view courses.csv
+vi courses.csv
+cleaara
+psql --username=freecodecamp --dbname=postgres
